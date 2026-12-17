@@ -1,15 +1,15 @@
 {
-  "enabled": false,
-  "showUpdate": false,
+  "enabled": true,
+  "showUpdate": true,
 
   "latestVersionCode": 25,
-  "latestVersionName": "2.5.0",
+  "latestVersionName": "11.1.0",
 
   "minimumVersionCode": 1,
 
   "title": "New Update Available",
   "message": "A new version is ready for you",
-  "dateText": "10 November 2026",
+  "dateText": "17 December 2026",
 
   "downloadBase64": "aHR0cHM6Ly90Lm1lL0Fua21vZHMw",
 
